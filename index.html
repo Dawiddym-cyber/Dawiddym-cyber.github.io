@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Dawiddym Cyber Lab — Security Research, AI Pentesting &amp; DYM Cyber</title>
+  <meta name="description" content="Cybersecurity portfolio, AI pentesting agents, OSINT tools, CTF writeups, and @DYMCyberEN / @DYMCyberFR channels by Dawiddym-cyber." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#">
+        <span class="brand-dot"></span>
+        <span>DYM CYBER LAB</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#projects">Projects</a>
+        <a href="#channels">Channels</a>
+        <a href="#focus">Research Focus</a>
+        <a class="nav-cta" href="https://github.com/Dawiddym-cyber" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">OFFENSIVE SECURITY · AI AGENTS · OSINT · CTF</div>
+        <h1>
+          Building <span class="pill-dark">AI SECURITY</span><br />
+          &amp; <span class="accent">CYBER LABS.</span>
+        </h1>
+        <p class="hero-sub">
+          Portfolio and open-source research lab of <strong>Dawiddym</strong> (<code>@Dawiddym-cyber</code>):
+          autonomous AI pentesting systems, document forgery &amp; OSINT tooling, CTF automation, and daily threat briefings on <strong>DYM CYBER</strong>.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore 14+ Lab Repos ↓</a>
+          <a class="btn btn-secondary" href="https://github.com/Dawiddym-cyber" target="_blank" rel="noopener">GitHub Profile ↗</a>
+          <a class="btn btn-ghost" href="https://www.youtube.com/@DYMCyberEN" target="_blank" rel="noopener">@DYMCyberEN ↗</a>
+        </div>
+
+        <div class="stats-row">
+          <div class="stat-card">
+            <div class="stat-num">18</div>
+            <div class="stat-label">Public GitHub Repositories</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">UNIGE</div>
+            <div class="stat-label">Advanced Security AI Agent</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-num">EN + FR</div>
+            <div class="stat-label">Daily Threat &amp; KEV Media</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED FLAGSHIPS -->
+    <section id="focus" class="section">
+      <div class="container">
+        <div class="section-kicker">CORE RESEARCH PILLARS</div>
+        <h2>Featured Engineering &amp; Research</h2>
+        <div class="cards-3">
+          <article class="card">
+            <div class="card-top">
+              <span class="tag tag-accent">AI PENTESTING</span>
+              <span class="card-id">UNIGE</span>
+            </div>
+            <h3>GENEVA AI Pentest Agent</h3>
+            <p>
+              Autonomous penetration-testing agent developed during the Advanced Security course at the University of Geneva, automating recon and vulnerability analysis loops.
+            </p>
+            <div class="card-links">
+              <a class="btn btn-primary" href="https://github.com/Dawiddym-cyber/GENEVA_AI_Pentest_agent" target="_blank" rel="noopener">View Repository ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="tag tag-accent">FORENSICS &amp; GRAPH AI</span>
+              <span class="card-id">PYTHON</span>
+            </div>
+            <h3>Document Forgery Detection</h3>
+            <p>
+              Applies graph network visualization and the Louvain community-detection algorithm to uncover tampered and modified documents across large datasets.
+            </p>
+            <div class="card-links">
+              <a class="btn btn-primary" href="https://github.com/Dawiddym-cyber/Document-Forgery-Detection-by-Network-Visualisation" target="_blank" rel="noopener">View Repository ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="tag tag-dark">CTF AUTOMATION</span>
+              <span class="card-id">DISCORD BOT</span>
+            </div>
+            <h3>CTFTimeBot &amp; Writeups</h3>
+            <p>
+              Automated nightly bot checking CTFtime.org and posting upcoming Capture The Flag competitions straight to Discord, paired with TryHackMe &amp; MetaCTF writeups.
+            </p>
+            <div class="card-links">
+              <a class="btn btn-primary" href="https://github.com/Dawiddym-cyber/CTFTimeBot" target="_blank" rel="noopener">CTFTimeBot ↗</a>
+              <a class="btn btn-secondary" href="https://github.com/Dawiddym-cyber/tryhackme_writeups" target="_blank" rel="noopener">Writeups</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTERABLE REPO DIRECTORY -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-kicker">REPOSITORY DIRECTORY</div>
+        <h2>Security Tools, Agents &amp; Archives</h2>
+        <p class="section-sub">
+          Filter across AI pentesting, OSINT &amp; forensics, CTF challenges, and security advisory archives hosted on <code>github.com/Dawiddym-cyber</code>.
+        </p>
+
+        <div class="search-wrap">
+          <input id="repo-search" type="search" placeholder="Search repos (e.g. GENEVA, OSINT, CTF, ARTEX, TryHackMe)..." />
+          <span id="repo-count" class="repo-count">15 repositories</span>
+        </div>
+
+        <div class="filter-pills" id="cat-filters">
+          <button class="filter-btn active" data-cat="all">All (15)</button>
+          <button class="filter-btn" data-cat="ai">AI &amp; Agents</button>
+          <button class="filter-btn" data-cat="osint">OSINT &amp; Forensics</button>
+          <button class="filter-btn" data-cat="ctf">CTF &amp; Writeups</button>
+          <button class="filter-btn" data-cat="research">Security Research</button>
+        </div>
+
+        <div id="repo-grid" class="repo-grid"></div>
+      </div>
+    </section>
+
+    <!-- CHANNELS & ECOSYSTEM -->
+    <section id="channels" class="section">
+      <div class="container">
+        <div class="section-kicker">MEDIA &amp; SISTER HUBS</div>
+        <h2>Cybersecurity Channels &amp; Live Feeds</h2>
+        <div class="cards-3">
+          <article class="card">
+            <div class="card-top">
+              <span class="tag tag-accent">ENGLISH SHORTS</span>
+              <span class="card-id">@DYMCyberEN</span>
+            </div>
+            <h3>DYM CYBER (English)</h3>
+            <p>
+              Fast daily breakdowns covering CISA KEV alerts, CVEs, breaking threat intel, and real-world defensive takeaways.
+            </p>
+            <div class="card-links">
+              <a class="btn btn-primary" href="https://www.youtube.com/@DYMCyberEN" target="_blank" rel="noopener">Watch EN ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="tag tag-accent">FRENCH SHORTS</span>
+              <span class="card-id">@DYMCyberFR</span>
+            </div>
+            <h3>DYM CYBER (Français)</h3>
+            <p>
+              Actualités cybersécurité, alertes CISA KEV et failles critiques expliquées en français en moins de 60 secondes.
+            </p>
+            <div class="card-links">
+              <a class="btn btn-primary" href="https://www.youtube.com/@DYMCyberFR" target="_blank" rel="noopener">Watch FR ↗</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-top">
+              <span class="tag tag-dark">SISTER LAB</span>
+              <span class="card-id">@LucyS4nti</span>
+            </div>
+            <h3>LucyS4nti Guides &amp; 100 Tools</h3>
+            <p>
+              31 free 2-page Tech &amp; Cybersecurity PDF Field Guides plus a searchable directory of 100 verified OSINT &amp; Blue Team tools.
+            </p>
+            <div class="card-links">
+              <a class="btn btn-primary" href="https://lucys4nti.github.io/" target="_blank" rel="noopener">Visit Hub ↗</a>
+              <a class="btn btn-secondary" href="https://lucys4nti.github.io/100-Cybersecurity-OSINT-Tools/" target="_blank" rel="noopener">100 Tools</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- TERMINAL CARD -->
+    <section class="section">
+      <div class="container">
+        <div class="terminal-card">
+          <div class="terminal-head">
+            <div class="dots">
+              <span class="dot red"></span>
+              <span class="dot yellow"></span>
+              <span class="dot green"></span>
+            </div>
+            <span class="term-title">dawiddym-cyber — quick clone &amp; audit disclaimer</span>
+          </div>
+          <div class="terminal-body">
+            <p>Clone any public research repository directly via GitHub CLI:</p>
+            <div class="code-row">
+              <code id="clone-cmd">gh repo clone Dawiddym-cyber/GENEVA_AI_Pentest_agent</code>
+              <button id="copy-btn" class="copy-btn" type="button">Copy</button>
+            </div>
+            <p class="term-note">
+              Disclaimer: All vulnerability PoCs, pentesting agents, and CTF scripts are published strictly for authorized education, academic research, and defensive hardening.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Dawiddym Cyber Lab</strong> (<code>@Dawiddym-cyber</code>) · Hosted on GitHub Pages
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/Dawiddym-cyber" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.youtube.com/@DYMCyberEN" target="_blank" rel="noopener">@DYMCyberEN</a>
+        <a href="https://www.youtube.com/@DYMCyberFR" target="_blank" rel="noopener">@DYMCyberFR</a>
+        <a href="https://lucys4nti.github.io/" target="_blank" rel="noopener">@LucyS4nti</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
