@@ -1583,7 +1583,7 @@ function renderKeywords() {
   kwGrid.innerHTML = list
     .map(
       (item) => `
-      <a class="kw-card" href="https://lucys4nti.github.io/LucyS4nti-Guides/#${item.kw}" target="_blank" rel="noopener">
+      <a class="kw-card" href="https://dawiddym-cyber.github.io/Guides/#${item.kw}" target="_blank" rel="noopener">
         <div class="kw-card-top">
           <span class="kw-badge">#${item.kw}</span>
           <span class="kw-num">Guide ${item.num} ↗</span>
